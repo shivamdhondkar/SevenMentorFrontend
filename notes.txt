@@ -1,0 +1,51 @@
+date : 22/10/2026
+
+
+WebDev:
+
+ls : Listing the files in a specific folder
+cd : Used for changing the directory or folder
+
+
+to go directly in the folder location on terminal
+right click on foldr and click on "Open in integrated terminal"
+
+26/10/2026
+web1 s web2 vs web3
+web1 : static only(1991-1004)
+web2 : dynamic in nature (2004-present)
+web3 : bitcoin, blockchain, decentralized syatems
+
+
+
+core language tools                  frameworks/ libraries 
+     (Standard)                      (optional/ choices)
+HTML                 -->   ReactJS/ angularJS/ vueJS
+css                  -->   Bootstrap/ tailwind
+js
+java                 -->   spring/boot
+python               -->   django / flask/ fastAPI
+modeJS               -->   express
+
+
+libraries                frameworks
+
+you have freedom 	nextJs --> vercel
+to choose
+
+eg reactJS
+
+
+
+
+
+
+28/10/2026
+ <button title="CLick here to view content">Click Me</button>
+   |		|				|	
+   |		|				|
+ tag	   attribute			     content
+
+
+
+ELEMENT SPECIFIC ATTRIBUTES:
