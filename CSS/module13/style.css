@@ -1,0 +1,77 @@
+/* Default style */
+#btn{
+    background-color: azure;
+}
+
+/* Stylw when hovering on the element */
+#btn:hover{
+    border: 2px solid red;
+    padding: 4px;
+    background-color: bisque;
+
+}
+
+/* Active Pseudo Code */
+#btn2:active{
+    background-color: brown;
+}
+
+/* Focus Pseudo Class */
+input:focus{
+    background-color: antiquewhite;
+    padding: 6px;
+    margin: 6px;
+    border: 2px solid red;
+}
+
+#pass:focus{
+    background-color: antiquewhite;
+    padding: 6px;
+    margin: 6px;
+    border: 2px solid green;
+}
+
+li:first-child{
+    color: brown;
+}
+
+li:last-child{
+    color: green;
+}
+
+li:nth-child(2){
+    color: blue;
+}
+
+
+/* --------------------------------------- */
+#para::first-letter{
+
+    color: purple;
+    font-size: x-large;
+    font-style: italic;
+
+}
+
+#para2::first-line{
+    color: brown;
+    font-style: italic;
+}
+
+h2::before{
+    content: "😁";
+}
+
+h2::after{
+    content: "🤔";
+}
+
+
+
+/* Selection pseudo element */
+#select::selection{
+    background-color: aqua;
+    border: brown;
+    font-style: italic;
+    fon
+}

@@ -1,0 +1,40 @@
+#heading{
+    /* Named Color */
+    color: brown; 
+
+
+    /* color:rgb(212, 171, 110);
+    You cam apply one color with different units liike rgb, hsl, hexadeimal values */
+
+    letter-spacing: 2px;
+    /* add the space between the individual letters */
+}
+
+#para{
+    font-family: 'Times New Roman', Times, serif;
+    /* first onegetting applied and others are just fallback fonts */
+
+    font-size: larger;
+    /* this property is responsible for font sizing */
+
+    font-weight: bolder;
+    /* decides font weight / thickness*/
+}
+
+p{
+    line-height: 1.5;
+    /* this defines the height between the multiple lines */
+
+}
+
+#para2{
+    text-decoration: underline;
+    /* this property represents the decoration for the given text 
+    like underline, overline, dashed */
+}
+
+#para3{
+    text-transform: uppercase;
+    /* transforms the text into lowercase, uppercase, capatilize(first letter of each word) */
+
+}
