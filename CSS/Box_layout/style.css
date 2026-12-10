@@ -1,0 +1,38 @@
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+}
+
+
+.box {
+  width: 260px;
+  height: 80px;
+  padding: 15px;
+  margin: 20px;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 6px;
+}
+
+/* Box 1: Block */
+.block-box {
+  display: block;
+  background-color: #ef4444; /* Red */
+}
+
+/* Box 2: Inline */
+.inline-box {
+  display: inline;
+  background-color: #10b981; /* Green */
+}
+
+/* Box 3: Inline-Block */
+.inline-block-box {
+  display: inline-block;
+  background-color: #3b82f6; /* Blue */
+}

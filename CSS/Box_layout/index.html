@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Layout Example</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h2>CSS Display Property Behavior</h2>
+    <p class="subtitle">Notice how width, height, line breaks, and top/bottom margins behave differently:</p>
+
+    <div class="box block-box">Box 1: display: block (Takes full width, starts on a new line)</div>
+
+    <span>Text before inline </span>
+    
+    <div class="box inline-box">Box 2: inline (Ignores width/height & top/bottom margin)</div>
+    
+    <div class="box inline-block-box">Box 3: inline-block (Stays in line, respects width/height & margins)</div>
+    
+    <span>  Text after inline-block</span>
+  </div>
+</body>
+</html>
