@@ -1,0 +1,42 @@
+
+
+/* This is the container /parent */
+.container {
+    min-height: 800px;
+    border: 2px solid black;
+    background-color: antiquewhite;
+    padding: 50px;
+    display: flex;
+    /* flex and flexbox */
+
+
+    /* without commenting */
+    /* flex Direction */
+    flex-direction: row;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+    /* flex-direction: column-reverse; */
+
+    /* justify content - flex-start, flex-end, center */
+    justify-content: center;
+    /* justify-content: flex-end; */
+
+
+    /* managing the space with justify content - space-around, space-between, space-evenly */
+    /* justify-content: space-evenly; */
+
+    /* allign item -works vertically */
+    align-items: center;
+
+}
+
+
+/* this is a child / the boxes under the parent container */
+.child {
+    border: 2px solid brown;
+    padding: 20px;
+    margin: 20px;
+    height: 20px;
+    width: 40px;
+    background-color: aqua;
+}
