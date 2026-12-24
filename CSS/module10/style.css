@@ -10,7 +10,7 @@
     /* flex and flexbox */
 
 
-    /* without commenting */
+    
     /* flex Direction */
     flex-direction: row;
     /* flex-direction: row-reverse; */
@@ -28,8 +28,9 @@
     /* allign item -works vertically */
     align-items: center;
 
-}
+    /* flex-wrap: wrap; */
 
+}
 
 /* this is a child / the boxes under the parent container */
 .child {
@@ -39,4 +40,20 @@
     height: 20px;
     width: 40px;
     background-color: aqua;
+}
+
+
+#box1{
+    background-color: yellow;
+    /* padding: 60px;
+    height: 600px; */
+    width: 200px;
+    flex-shrink: 2;
+}
+
+#box2{
+    /* height: 300px;
+    padding: 40px; */
+    width: 200px;
+    flex-shrink: 2;
 }

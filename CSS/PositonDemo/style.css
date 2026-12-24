@@ -1,0 +1,13 @@
+#outer{
+    border: 2px solid black;
+    position: relative;
+    width: 380px;
+    height: 240px;
+    padding: 24px;
+}
+
+#inner{
+    border: 2px solid Green;
+    position: absolute;
+    padding: 8px 14px;
+}

@@ -1,0 +1,49 @@
+
+/* Styling the container for mobile first */
+#container{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    height: 600px;
+    width: 300px;
+    background-color: bisque;
+}
+
+.cards{
+    border: 2px solid black;
+    height: 70px;
+    width: 150px;
+    padding: 10px;
+    margin: 10px;
+    background-color: aquamarine;
+}
+
+/* min-width : 768 --> the displays which are greater than this 
+    max-width :768 --> */
+
+/* Media Queries for desktop or bigger screen */
+@media screen and (min-width:768px) {
+    #container{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    height: 600px;
+    width: auto;
+    background-color: brown;
+    display: flex;
+}
+    
+}
+
+@media screen and (max-width:425px) {
+    #container{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    height: 600px;
+    width: auto;
+    background-color: red;
+    
+}
+    
+}

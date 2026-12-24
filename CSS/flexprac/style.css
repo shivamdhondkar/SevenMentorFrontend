@@ -1,0 +1,23 @@
+.cont{
+    border: 2px solid black;
+    min-height: 600px;
+    background-color: burlywood;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.flexboxes{
+    border: 2px solid orangered;
+    background-color: aliceblue;
+    height: 60px;
+    width: 100px;
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    
+}

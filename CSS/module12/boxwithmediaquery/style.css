@@ -1,0 +1,26 @@
+#container{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    background-color: aquamarine;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    direction: row;
+
+}
+
+.Box{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    background-color: gray;
+    height: 60px;
+}
+
+@media screen and (max-width:786px){
+    #container{
+        flex-direction: column;
+    }
+    
+}

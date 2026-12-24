@@ -1,0 +1,29 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+
+body{
+    background-color: gray;
+}
+
+/* media Queries */
+h2{
+    background-color: bisque;
+    color: red;
+}
+
+
+/* now condition comes when the screen size will change */
+
+
+@media screen and (max-width:768px){
+    
+    h2{
+        background-color: black;
+    }
+}
