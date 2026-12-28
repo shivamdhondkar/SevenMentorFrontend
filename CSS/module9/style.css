@@ -1,0 +1,37 @@
+#head2{
+    background-color: antiquewhite;
+    position: static;
+    /* even you dont mention as a static it will consider as a static only */
+
+}
+
+#box{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 40px;
+    background-color: orange;
+
+    position: relative;
+    top: 20px;
+    left: 40px;
+    right: 20px;
+}
+
+#parent{
+    border: 2px solid black;
+    width: 400px;
+    height: 200px;
+    position: relative;
+
+}
+
+#child{
+    border: 2px solid red;
+    width: 200px;
+    height: 100px;
+    background-color: antiquewhite;
+    
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
