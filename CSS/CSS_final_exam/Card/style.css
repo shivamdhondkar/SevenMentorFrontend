@@ -1,0 +1,33 @@
+#container{
+    border: 2px solid black;
+    background-color: antiquewhite;
+    width: 250px;
+    height: 250px;
+    
+    
+}
+
+#photo{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left: 50px;
+    box-shadow: 2px 2px; 
+}
+
+#name{
+    margin-left: 30px;
+}
+
+#follow{
+    margin: 15px;
+}
+
+#message{
+    margin: 15px;
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+}
