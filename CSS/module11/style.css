@@ -1,0 +1,52 @@
+/* Container holding 3 boxes */
+
+#container{
+    border: 2px solid black;
+    padding: 80px;
+    background-color: antiquewhite;
+
+    /* Grid property */
+    display: grid;
+
+    /* rows and columns */
+    grid-template-rows: 100px 100px 100px 100px;
+    grid-template-columns: 100px 100px 100px ;
+}
+
+
+/* Properties applied to the boxes */
+.box{
+    border: 2px solid red;
+    padding: 20px;
+    /* height: 50px;
+    width: 50px; */
+}
+
+/* targating the individual boxex */
+.box1{
+    background-color: yellow;
+    grid-row-start: 1;
+    grid-column-start: 1;
+    grid-row-end: 1;
+    grid-column-end: 4;
+}
+
+.box2{
+    background-color: aqua;
+    grid-row-start: 1;
+    grid-column-start: 2;
+    grid-row-end: 2;
+    grid-column-end: 4;
+}
+
+.box3{
+    background-color: brown;
+    /* grid-row-start: 2;
+    grid-column-start: 1;
+    grid-row-end: 4;
+    grid-column-end: 1; */
+
+    grid-row: 2/4;
+    grid-column: 1/1;
+    /* Short hand properties */
+}
